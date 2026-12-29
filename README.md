@@ -30,9 +30,29 @@ The original Voulge can't go above Fine. This build can roll Legendary with near
 
 - Windows
 - Mount & Blade II: Bannerlord, installed (used with 1.4.8)
-- The .NET SDK, to build it
+
+## Download
+
+1. Get the zip from the [latest release](https://github.com/cRazyeye19/SmithingCalc/releases/latest) and unzip it anywhere. It is not a mod, so keep it out of your `Modules` folder.
+2. Open PowerShell in the unzipped folder and tell the tool where your game is:
+
+   ```powershell
+   $env:BANNERLORD_GAME = "C:\path\to\Mount & Blade II Bannerlord"
+   ```
+
+3. Try it:
+
+   ```powershell
+   .\SmithingCalc.exe replicate Voulge
+   ```
+
+It runs in a terminal, so double-clicking it only flashes a window. The path lasts until you close PowerShell. You can also pass `--game <folder>` with any command.
+
+The examples below use `bin\SmithingCalc.exe`, which is where a build puts it. With the download, type `.\SmithingCalc.exe` instead.
 
 ## Build
+
+To build it yourself, you need the .NET SDK.
 
 From the project folder, with your own game path:
 
